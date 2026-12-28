@@ -89,11 +89,13 @@ Jeder Fahrzeugordner enthält die Mod (`FS25_...`) und das Modell für Blender (
 
 **Die Mods können noch Fehler haben. Ich habe aktuell keine Zeit, sie fertig zu bauen.** Lenkung, Licht und Blinker wurden zuletzt geändert und sind im Spiel noch nicht vollständig getestet.
 
+**Innenraum:** Der Enok hat noch keinen Innenraum, die Scheiben sind dunkel. Auch die anderen Fahrzeuge sind innen nicht gebaut, die Fahrerkamera sitzt außen.
+
 **Performance:** Die Modelle sind sehr detailliert und können das Spiel bremsen, vor allem mit mehreren Fahrzeugen gleichzeitig. Ideen zur Verbesserung sind sehr willkommen, gern als Issue oder Pull Request.
 
 Fehler kannst du gern unter **Issues** melden, am besten mit der Datei `log.txt` aus `Dokumente\My Games\FarmingSimulator2025`. Eine schnelle Antwort kann ich nicht versprechen.
 
-**English:** These mods may still have issues. The models are very detailed and can slow the game down, especially with several vehicles at once. I currently don't have the time to finish them. Ideas and pull requests are very welcome. Feel free to report problems under **Issues**, but please don't expect a quick fix.
+**English:** These mods may still have issues. The Enok has no interior yet, and neither do the other vehicles. The models are very detailed and can slow the game down, especially with several vehicles at once. I currently don't have the time to finish them. Ideas and pull requests are very welcome. Feel free to report problems under **Issues**, but please don't expect a quick fix.
 
 ## Lizenz
 
