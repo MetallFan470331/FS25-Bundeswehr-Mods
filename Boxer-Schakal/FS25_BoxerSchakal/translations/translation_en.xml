@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <elements>
+        <e k="input_BOXER_TURRET" v="Turret left / right"/>
+        <e k="input_BOXER_TURRET_1" v="Turret left"/>
+        <e k="input_BOXER_TURRET_2" v="Turret right"/>
+        <e k="input_BOXER_GUN" v="Raise / lower gun"/>
+        <e k="input_BOXER_GUN_1" v="Raise gun"/>
+        <e k="input_BOXER_GUN_2" v="Lower gun"/>
+        <e k="input_BOXER_RESET" v="Reset turret and gun"/>
+        <e k="boxer_group" v="Turret control"/>
+        <e k="boxer_function" v="Wheeled infantry fighting vehicle with rotating turret and elevating gun. Cannot fire."/>
+        <e k="boxer_typeDesc" v="Wheeled infantry fighting vehicle"/>
+        <e k="input_BOXER_BLINK_LEFT" v="Turn signal left"/>
+        <e k="input_BOXER_BLINK_RIGHT" v="Turn signal right"/>
+        <e k="input_BOXER_BLINK_HAZARD" v="Hazard lights"/>
+    </elements>
+</l10n>

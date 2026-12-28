@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="94">
+    <author>MetallFan470331</author>
+    <version>1.2.0.0</version>
+    <title>
+        <de>Puma S1</de>
+        <en>Puma S1</en>
+    </title>
+    <description>
+        <de><![CDATA[Schützenpanzer Puma S1 als fahrbares Fahrzeug, ohne Schussfunktion.
+
+- drehbarer Turm, Rohr heben und senken
+- Taste X: Turm und Rohr zurück in die Ausgangsposition
+- drei Ansichten: außen, Fahrer an der Luke, Kommandant auf dem Turm
+- bewegte Ketten und Laufrollen
+- Fahrlicht, Fernlicht, Rücklicht, Bremslicht, Rückfahrlicht und Rundumleuchten
+- Blinker einzeln: Alt+1 links, Alt+2 rechts, Alt+3 Warnblinker
+- eigene Motor- und Turmgeräusche]]></de>
+        <en><![CDATA[Puma S1 infantry fighting vehicle as a drivable vehicle, without any firing function.
+
+- rotating turret, gun elevation
+- X key: turret and gun back to the start position
+- three views: outside, driver at the hatch, commander on the turret
+- moving tracks and road wheels
+- headlights, high beam, tail, brake and reverse lights, beacons
+- turn signals: Alt+1 left, Alt+2 right, Alt+3 hazard
+- own engine and turret sounds]]></en>
+    </description>
+    <iconFilename>icon_pumaS1.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <l10n filenamePrefix="translations/translation"/>
+    <brands>
+        <brand name="PSM" title="PSM" image="store/brand_psm.dds"/>
+    </brands>
+    <actions>
+        <action name="PUMA_TURRET" axisType="FULL" category="VEHICLE"/>
+        <action name="PUMA_GUN" axisType="FULL" category="VEHICLE"/>
+        <action name="PUMA_RESET" axisType="HALF" category="VEHICLE"/>
+        <action name="PUMA_BLINK_LEFT" axisType="HALF" category="VEHICLE"/>
+        <action name="PUMA_BLINK_RIGHT" axisType="HALF" category="VEHICLE"/>
+        <action name="PUMA_BLINK_HAZARD" axisType="HALF" category="VEHICLE"/>
+    </actions>
+    <inputBinding>
+        <actionBinding action="PUMA_TURRET">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_left" axisComponent="+"/>
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_right" axisComponent="-"/>
+        </actionBinding>
+        <actionBinding action="PUMA_GUN">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_up" axisComponent="+"/>
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_down" axisComponent="-"/>
+        </actionBinding>
+        <actionBinding action="PUMA_RESET">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_x"/>
+        </actionBinding>
+        <actionBinding action="PUMA_BLINK_LEFT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_1"/>
+        </actionBinding>
+        <actionBinding action="PUMA_BLINK_RIGHT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_2"/>
+        </actionBinding>
+        <actionBinding action="PUMA_BLINK_HAZARD">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_3"/>
+        </actionBinding>
+    </inputBinding>
+    <specializations>
+        <specialization name="pumaTracks" className="PumaTracks" filename="scripts/PumaTracks.lua"/>
+        <specialization name="pumaReset" className="PumaReset" filename="scripts/PumaReset.lua"/>
+        <specialization name="pumaExtras" className="PumaExtras" filename="scripts/PumaExtras.lua"/>
+    </specializations>
+    <vehicleTypes>
+        <type name="puma" parent="tractor" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+            <specialization name="FS25_PumaS1.pumaTracks"/>
+            <specialization name="FS25_PumaS1.pumaReset"/>
+            <specialization name="FS25_PumaS1.pumaExtras"/>
+        </type>
+    </vehicleTypes>
+    <storeItems>
+        <storeItem xmlFilename="pumaS1.xml"/>
+    </storeItems>
+</modDesc>

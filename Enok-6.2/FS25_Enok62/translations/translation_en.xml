@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <elements>
+        <e k="input_ENOK_TURRET" v="Turret left / right"/>
+        <e k="input_ENOK_TURRET_1" v="Turret left"/>
+        <e k="input_ENOK_TURRET_2" v="Turret right"/>
+        <e k="input_ENOK_GUN" v="Raise / lower gun"/>
+        <e k="input_ENOK_GUN_1" v="Raise gun"/>
+        <e k="input_ENOK_GUN_2" v="Lower gun"/>
+        <e k="input_ENOK_RESET" v="Reset turret and gun"/>
+        <e k="enok_group" v="Turret control"/>
+        <e k="enok_function" v="Protected patrol vehicle, optionally with a rotating weapon station. Does not fire."/>
+        <e k="enok_typeDesc" v="Protected vehicle"/>
+        <e k="input_ENOK_BLINK_LEFT" v="Turn signal left"/>
+        <e k="input_ENOK_BLINK_RIGHT" v="Turn signal right"/>
+        <e k="input_ENOK_BLINK_HAZARD" v="Hazard lights"/>
+        <e k="enok_station" v="Weapon station"/>
+        <e k="enok_stationNo" v="Without weapon station"/>
+        <e k="enok_stationYes" v="With weapon station"/>
+    </elements>
+</l10n>

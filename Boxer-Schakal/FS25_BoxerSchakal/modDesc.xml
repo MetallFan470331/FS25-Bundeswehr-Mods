@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="94">
+    <author>MetallFan470331</author>
+    <version>1.1.0.0</version>
+    <title>
+        <de>Boxer Schakal</de>
+        <en>Boxer Schakal</en>
+    </title>
+    <description>
+        <de><![CDATA[Radschützenpanzer Boxer Schakal als fahrbares Fahrzeug, ohne Schussfunktion.
+
+- drehbarer Turm, Rohr heben und senken
+- Taste X: Turm und Rohr zurück in die Ausgangsposition
+- drei Ansichten: außen, Fahrer an der Luke, Kommandant auf dem Turm
+- acht angetriebene Räder mit Federung, die beiden vorderen Achsen lenken
+- Fahrlicht, Fernlicht, Rücklicht, Bremslicht, Rückfahrlicht und Rundumleuchten
+- Blinker einzeln: Alt+1 links, Alt+2 rechts, Alt+3 Warnblinker
+- eigene Motor- und Turmgeräusche]]></de>
+        <en><![CDATA[Boxer Schakal wheeled infantry fighting vehicle as a drivable vehicle, without any firing function.
+
+- rotating turret, gun elevation
+- X key: turret and gun back to the start position
+- three views: outside, driver at the hatch, commander on the turret
+- eight driven wheels with suspension, steering on the two front axles
+- headlights, high beam, tail, brake and reverse lights, beacons
+- turn signals: Alt+1 left, Alt+2 right, Alt+3 hazard
+- own engine and turret sounds]]></en>
+    </description>
+    <iconFilename>icon_boxerSchakal.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <l10n filenamePrefix="translations/translation"/>
+    <brands>
+        <brand name="ARTEC" title="ARTEC" image="store/brand_artec.dds"/>
+    </brands>
+    <actions>
+        <action name="BOXER_TURRET" axisType="FULL" category="VEHICLE"/>
+        <action name="BOXER_GUN" axisType="FULL" category="VEHICLE"/>
+        <action name="BOXER_RESET" axisType="HALF" category="VEHICLE"/>
+        <action name="BOXER_BLINK_LEFT" axisType="HALF" category="VEHICLE"/>
+        <action name="BOXER_BLINK_RIGHT" axisType="HALF" category="VEHICLE"/>
+        <action name="BOXER_BLINK_HAZARD" axisType="HALF" category="VEHICLE"/>
+    </actions>
+    <inputBinding>
+        <actionBinding action="BOXER_TURRET">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_left" axisComponent="+"/>
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_right" axisComponent="-"/>
+        </actionBinding>
+        <actionBinding action="BOXER_GUN">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_up" axisComponent="+"/>
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_down" axisComponent="-"/>
+        </actionBinding>
+        <actionBinding action="BOXER_RESET">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_x"/>
+        </actionBinding>
+        <actionBinding action="BOXER_BLINK_LEFT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_1"/>
+        </actionBinding>
+        <actionBinding action="BOXER_BLINK_RIGHT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_2"/>
+        </actionBinding>
+        <actionBinding action="BOXER_BLINK_HAZARD">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_3"/>
+        </actionBinding>
+    </inputBinding>
+    <specializations>
+        <specialization name="boxerReset" className="BoxerReset" filename="scripts/BoxerReset.lua"/>
+        <specialization name="boxerExtras" className="BoxerExtras" filename="scripts/BoxerExtras.lua"/>
+    </specializations>
+    <vehicleTypes>
+        <type name="boxer" parent="tractor" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+            <specialization name="FS25_BoxerSchakal.boxerReset"/>
+            <specialization name="FS25_BoxerSchakal.boxerExtras"/>
+        </type>
+    </vehicleTypes>
+    <storeItems>
+        <storeItem xmlFilename="boxerSchakal.xml"/>
+    </storeItems>
+</modDesc>

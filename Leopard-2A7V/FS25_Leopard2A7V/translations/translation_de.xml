@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <elements>
+        <e k="input_LEOPARD_TURRET" v="Turm links / rechts"/>
+        <e k="input_LEOPARD_TURRET_1" v="Turm links"/>
+        <e k="input_LEOPARD_TURRET_2" v="Turm rechts"/>
+        <e k="input_LEOPARD_GUN" v="Rohr heben / senken"/>
+        <e k="input_LEOPARD_GUN_1" v="Rohr heben"/>
+        <e k="input_LEOPARD_GUN_2" v="Rohr senken"/>
+        <e k="input_LEOPARD_RESET" v="Turm und Rohr zurückstellen"/>
+        <e k="leopard_group" v="Turmsteuerung"/>
+        <e k="leopard_function" v="Kampfpanzer mit drehbarem Turm und höhenverstellbarem Rohr. Nicht schussfähig."/>
+        <e k="leopard_typeDesc" v="Kampfpanzer"/>
+        <e k="input_LEOPARD_BLINK_LEFT" v="Blinker links"/>
+        <e k="input_LEOPARD_BLINK_RIGHT" v="Blinker rechts"/>
+        <e k="input_LEOPARD_BLINK_HAZARD" v="Warnblinker"/>
+    </elements>
+</l10n>

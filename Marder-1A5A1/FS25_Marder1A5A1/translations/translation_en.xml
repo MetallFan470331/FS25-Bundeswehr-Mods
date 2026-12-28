@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <elements>
+        <e k="input_MARDER_TURRET" v="Turret left / right"/>
+        <e k="input_MARDER_TURRET_1" v="Turret left"/>
+        <e k="input_MARDER_TURRET_2" v="Turret right"/>
+        <e k="input_MARDER_GUN" v="Raise / lower gun"/>
+        <e k="input_MARDER_GUN_1" v="Raise gun"/>
+        <e k="input_MARDER_GUN_2" v="Lower gun"/>
+        <e k="input_MARDER_RESET" v="Reset turret and gun"/>
+        <e k="marder_group" v="Turret control"/>
+        <e k="marder_function" v="Infantry fighting vehicle with rotating turret and elevating gun. Cannot fire."/>
+        <e k="marder_typeDesc" v="Infantry fighting vehicle"/>
+        <e k="input_MARDER_BLINK_LEFT" v="Turn signal left"/>
+        <e k="input_MARDER_BLINK_RIGHT" v="Turn signal right"/>
+        <e k="input_MARDER_BLINK_HAZARD" v="Hazard lights"/>
+    </elements>
+</l10n>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <elements>
+        <e k="input_PUMA_TURRET" v="Turm links / rechts"/>
+        <e k="input_PUMA_TURRET_1" v="Turm links"/>
+        <e k="input_PUMA_TURRET_2" v="Turm rechts"/>
+        <e k="input_PUMA_GUN" v="Rohr heben / senken"/>
+        <e k="input_PUMA_GUN_1" v="Rohr heben"/>
+        <e k="input_PUMA_GUN_2" v="Rohr senken"/>
+        <e k="input_PUMA_RESET" v="Turm und Rohr zurückstellen"/>
+        <e k="puma_group" v="Turmsteuerung"/>
+        <e k="puma_function" v="Schützenpanzer mit drehbarem Turm und höhenverstellbarem Rohr. Nicht schussfähig."/>
+        <e k="puma_typeDesc" v="Schützenpanzer"/>
+        <e k="input_PUMA_BLINK_LEFT" v="Blinker links"/>
+        <e k="input_PUMA_BLINK_RIGHT" v="Blinker rechts"/>
+        <e k="input_PUMA_BLINK_HAZARD" v="Warnblinker"/>
+    </elements>
+</l10n>

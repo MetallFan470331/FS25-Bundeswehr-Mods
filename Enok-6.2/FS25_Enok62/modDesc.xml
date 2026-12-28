@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="94">
+    <author>MetallFan470331</author>
+    <version>1.0.0.0</version>
+    <title>
+        <de>Enok 6.2</de>
+        <en>Enok 6.2</en>
+    </title>
+    <description>
+        <de><![CDATA[Geschütztes Patrouillenfahrzeug Enok 6.2, ohne Schussfunktion.
+
+- im Shop wählbar: mit oder ohne Waffenstation
+- Waffenstation drehbar, Waffe heben und senken, Taste X stellt sie zurück
+- drei Ansichten: außen, Fahrer, Dach
+- Allrad, Vorderachse lenkt nach links und rechts
+- Fahrlicht, Fernlicht, Rücklicht, Bremslicht, Rückfahrlicht und Rundumleuchten
+- Blinker einzeln: Alt+1 links, Alt+2 rechts, Alt+3 Warnblinker
+- eigene Motorgeräusche]]></de>
+        <en><![CDATA[Enok 6.2 protected patrol vehicle, without any firing function.
+
+- shop option: with or without weapon station
+- rotating weapon station, weapon elevation, X key returns it to the start position
+- three views: outside, driver, roof
+- all-wheel drive, front axle steering
+- headlights, high beam, tail, brake and reverse lights, beacons
+- turn signals: Alt+1 left, Alt+2 right, Alt+3 hazard
+- own engine sounds]]></en>
+    </description>
+    <iconFilename>icon_enok62.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <l10n filenamePrefix="translations/translation"/>
+    <brands>
+        <brand name="ACS" title="ACS" image="store/brand_acs.dds"/>
+    </brands>
+    <actions>
+        <action name="ENOK_TURRET" axisType="FULL" category="VEHICLE"/>
+        <action name="ENOK_GUN" axisType="FULL" category="VEHICLE"/>
+        <action name="ENOK_RESET" axisType="HALF" category="VEHICLE"/>
+        <action name="ENOK_BLINK_LEFT" axisType="HALF" category="VEHICLE"/>
+        <action name="ENOK_BLINK_RIGHT" axisType="HALF" category="VEHICLE"/>
+        <action name="ENOK_BLINK_HAZARD" axisType="HALF" category="VEHICLE"/>
+    </actions>
+    <inputBinding>
+        <actionBinding action="ENOK_TURRET">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_left" axisComponent="+"/>
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_right" axisComponent="-"/>
+        </actionBinding>
+        <actionBinding action="ENOK_GUN">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_up" axisComponent="+"/>
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_down" axisComponent="-"/>
+        </actionBinding>
+        <actionBinding action="ENOK_RESET">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_x"/>
+        </actionBinding>
+        <actionBinding action="ENOK_BLINK_LEFT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_1"/>
+        </actionBinding>
+        <actionBinding action="ENOK_BLINK_RIGHT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_2"/>
+        </actionBinding>
+        <actionBinding action="ENOK_BLINK_HAZARD">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_3"/>
+        </actionBinding>
+    </inputBinding>
+    <specializations>
+        <specialization name="enokReset" className="EnokReset" filename="scripts/EnokReset.lua"/>
+        <specialization name="enokExtras" className="EnokExtras" filename="scripts/EnokExtras.lua"/>
+    </specializations>
+    <vehicleTypes>
+        <type name="enok" parent="tractor" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+            <specialization name="FS25_Enok62.enokReset"/>
+            <specialization name="FS25_Enok62.enokExtras"/>
+        </type>
+    </vehicleTypes>
+    <storeItems>
+        <storeItem xmlFilename="enok62.xml"/>
+    </storeItems>
+</modDesc>

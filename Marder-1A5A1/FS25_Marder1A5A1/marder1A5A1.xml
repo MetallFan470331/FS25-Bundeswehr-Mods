@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<vehicle type="marder1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../shared/xml/schema/vehicle.xsd">
+    <annotation>Marder 1 A5A1</annotation>
+    <storeData>
+        <name>Marder 1 A5A1</name>
+        <specs>
+            <power>750</power>
+            <maxSpeed>65</maxSpeed>
+        </specs>
+        <functions>
+            <function>$l10n_marder_function</function>
+        </functions>
+        <image>store/store_marder1A5A1.dds</image>
+        <price>2500000</price>
+        <lifetime>1200</lifetime>
+        <rotation>0</rotation>
+        <brand>RHEINMETALL</brand>
+        <category>trucks</category>
+    </storeData>
+    <base>
+        <typeDesc>$l10n_marder_typeDesc</typeDesc>
+        <filename>marder1A5A1.i3d</filename>
+        <size width="3.6" length="7.2" height="3.1"/>
+        <components>
+            <component centerOfMass="0 0.65 -0.07" solverIterationCount="20" mass="34700"/>
+        </components>
+        <schemaOverlay attacherJointPosition="0 0" name="TRUCK"/>
+        <mapHotspot type="TRUCK"/>
+    </base>
+    <wheels>
+        <wheelConfigurations>
+            <wheelConfiguration name="$l10n_configuration_valueDefault" saveId="TRACKS">
+                <wheels autoRotateBackSpeed="2.5">
+                    <wheel isLeft="true" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprLeft1" driveNode="wheelDriveLeft1" radius="0.395" width="0.45" mass="0.35" tireType="crawler" rotSpeed="72.0" rotSpeedNeg="72.0" rotMax="30.2" rotMin="-30.2" restLoad="4.7" forcePointRatio="0.5" initialCompression="30" suspTravel="0.16" spring="100" damper="130" frictionScale="1.35"/>
+                    </wheel>
+                    <wheel isLeft="false" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprRight1" driveNode="wheelDriveRight1" radius="0.395" width="0.45" mass="0.35" tireType="crawler" rotSpeed="72.0" rotSpeedNeg="72.0" rotMax="30.2" rotMin="-30.2" restLoad="4.7" forcePointRatio="0.5" initialCompression="30" suspTravel="0.16" spring="100" damper="130" frictionScale="1.35"/>
+                    </wheel>
+                    <wheel isLeft="true" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprLeft2" driveNode="wheelDriveLeft2" radius="0.395" width="0.45" mass="0.35" tireType="crawler" rotSpeed="26.2" rotSpeedNeg="26.2" rotMax="11.0" rotMin="-11.0" restLoad="4.7" forcePointRatio="0.5" initialCompression="30" suspTravel="0.16" spring="100" damper="130" frictionScale="1.35"/>
+                    </wheel>
+                    <wheel isLeft="false" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprRight2" driveNode="wheelDriveRight2" radius="0.395" width="0.45" mass="0.35" tireType="crawler" rotSpeed="26.2" rotSpeedNeg="26.2" rotMax="11.0" rotMin="-11.0" restLoad="4.7" forcePointRatio="0.5" initialCompression="30" suspTravel="0.16" spring="100" damper="130" frictionScale="1.35"/>
+                    </wheel>
+                    <wheel isLeft="true" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprLeft3" driveNode="wheelDriveLeft3" radius="0.395" width="0.45" mass="0.35" tireType="crawler" rotSpeed="-26.0" rotSpeedNeg="-26.0" rotMax="10.9" rotMin="-10.9" restLoad="4.7" forcePointRatio="0.5" initialCompression="30" suspTravel="0.16" spring="100" damper="130" frictionScale="1.35"/>
+                    </wheel>
+                    <wheel isLeft="false" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprRight3" driveNode="wheelDriveRight3" radius="0.395" width="0.45" mass="0.35" tireType="crawler" rotSpeed="-26.0" rotSpeedNeg="-26.0" rotMax="10.9" rotMin="-10.9" restLoad="4.7" forcePointRatio="0.5" initialCompression="30" suspTravel="0.16" spring="100" damper="130" frictionScale="1.35"/>
+                    </wheel>
+                    <wheel isLeft="true" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprLeft4" driveNode="wheelDriveLeft4" radius="0.395" width="0.45" mass="0.35" tireType="crawler" rotSpeed="-72.1" rotSpeedNeg="-72.1" rotMax="30.3" rotMin="-30.3" restLoad="4.7" forcePointRatio="0.5" initialCompression="30" suspTravel="0.16" spring="100" damper="130" frictionScale="1.35"/>
+                    </wheel>
+                    <wheel isLeft="false" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprRight4" driveNode="wheelDriveRight4" radius="0.395" width="0.45" mass="0.35" tireType="crawler" rotSpeed="-72.1" rotSpeedNeg="-72.1" rotMax="30.3" rotMin="-30.3" restLoad="4.7" forcePointRatio="0.5" initialCompression="30" suspTravel="0.16" spring="100" damper="130" frictionScale="1.35"/>
+                    </wheel>
+                </wheels>
+            </wheelConfiguration>
+        </wheelConfigurations>
+    </wheels>
+    <speedRotatingParts>
+        <speedRotatingPart node="roadWheelLeft1" wheelIndex="1" wheelScale="1.09"/>
+        <speedRotatingPart node="roadWheelLeft2" wheelIndex="3" wheelScale="1.09"/>
+        <speedRotatingPart node="roadWheelLeft3" wheelIndex="3" wheelScale="1.09"/>
+        <speedRotatingPart node="roadWheelLeft4" wheelIndex="5" wheelScale="1.09"/>
+        <speedRotatingPart node="roadWheelLeft5" wheelIndex="5" wheelScale="1.09"/>
+        <speedRotatingPart node="roadWheelLeft6" wheelIndex="7" wheelScale="1.09"/>
+        <speedRotatingPart node="sprocketLeft" wheelIndex="1" wheelScale="1.07"/>
+        <speedRotatingPart node="idlerLeft" wheelIndex="7" wheelScale="1.11"/>
+        <speedRotatingPart node="returnRollerLeft1" wheelIndex="1" wheelScale="-3.8"/>
+        <speedRotatingPart node="returnRollerLeft2" wheelIndex="3" wheelScale="-3.8"/>
+        <speedRotatingPart node="returnRollerLeft3" wheelIndex="5" wheelScale="-3.8"/>
+        <speedRotatingPart node="roadWheelRight1" wheelIndex="2" wheelScale="1.09"/>
+        <speedRotatingPart node="roadWheelRight2" wheelIndex="4" wheelScale="1.09"/>
+        <speedRotatingPart node="roadWheelRight3" wheelIndex="4" wheelScale="1.09"/>
+        <speedRotatingPart node="roadWheelRight4" wheelIndex="6" wheelScale="1.09"/>
+        <speedRotatingPart node="roadWheelRight5" wheelIndex="6" wheelScale="1.09"/>
+        <speedRotatingPart node="roadWheelRight6" wheelIndex="8" wheelScale="1.09"/>
+        <speedRotatingPart node="sprocketRight" wheelIndex="2" wheelScale="1.07"/>
+        <speedRotatingPart node="idlerRight" wheelIndex="8" wheelScale="1.11"/>
+        <speedRotatingPart node="returnRollerRight1" wheelIndex="2" wheelScale="-3.8"/>
+        <speedRotatingPart node="returnRollerRight2" wheelIndex="4" wheelScale="-3.8"/>
+        <speedRotatingPart node="returnRollerRight3" wheelIndex="6" wheelScale="-3.8"/>
+    </speedRotatingParts>
+    <marderTracks pitch="0.19037">
+        <track node="trackLeft"/>
+        <track node="trackRight"/>
+    </marderTracks>
+    <marderReset>
+        <tool node="turret_rot" speed="40" acceleration="50"/>
+        <tool node="gun_rot" speed="25" acceleration="40"/>
+    </marderReset>
+    <motorized statsType="truck">
+        <consumerConfigurations>
+            <consumerConfiguration>
+                <consumer fillUnitIndex="1" usage="130" fillType="diesel"/>
+            </consumerConfiguration>
+        </consumerConfigurations>
+        <differentialConfigurations>
+            <differentialConfiguration>
+                <differentials>
+                    <differential torqueRatio="0.5" maxSpeedRatio="2" wheelIndex1="1" wheelIndex2="2"/>
+                    <differential torqueRatio="0.5" maxSpeedRatio="2" wheelIndex1="3" wheelIndex2="4"/>
+                    <differential torqueRatio="0.5" maxSpeedRatio="2" wheelIndex1="5" wheelIndex2="6"/>
+                    <differential torqueRatio="0.5" maxSpeedRatio="2" wheelIndex1="7" wheelIndex2="8"/>
+                    <differential torqueRatio="0.5" maxSpeedRatio="1.3" differentialIndex1="1" differentialIndex2="2"/>
+                    <differential torqueRatio="0.5" maxSpeedRatio="1.3" differentialIndex1="3" differentialIndex2="4"/>
+                    <differential torqueRatio="0.5" maxSpeedRatio="1.3" differentialIndex1="5" differentialIndex2="6"/>
+                </differentials>
+            </differentialConfiguration>
+        </differentialConfigurations>
+        <motorConfigurations>
+            <motorConfiguration name="Liebherr 550 kW" hp="750" price="0" consumerConfigurationIndex="1">
+                <motor torqueScale="3.1" minRpm="650" maxRpm="2000" maxForwardSpeed="65" maxBackwardSpeed="30" brakeForce="55" lowBrakeForceScale="0.15" accelerationLimit="1.8" dampingRateScale="0.4">
+                    <torque rpm="650" torque="0.62"/>
+                    <torque rpm="1000" torque="0.92"/>
+                    <torque rpm="1300" torque="1.0"/>
+                    <torque rpm="1600" torque="0.97"/>
+                    <torque rpm="1900" torque="0.895"/>
+                    <torque rpm="2000" torque="0.8"/>
+                </motor>
+                <transmission autoGearChangeTime="0.6" gearChangeTime="0.3" startGearThreshold="0.5" axleRatio="1" name="$l10n_info_transmission_powerShift">
+                    <directionChange useGear="true" changeTime="0.5"/>
+                    <forwardGear maxSpeed="16" name="1"/>
+                    <forwardGear maxSpeed="28" name="2"/>
+                    <forwardGear maxSpeed="44" name="3"/>
+                    <forwardGear maxSpeed="65" name="4"/>
+                    <backwardGear maxSpeed="8" name="R1"/>
+                    <backwardGear maxSpeed="14" name="R2"/>
+                    <backwardGear maxSpeed="22" name="R3"/>
+                    <backwardGear maxSpeed="30" name="R4"/>
+                </transmission>
+            </motorConfiguration>
+        </motorConfigurations>
+        <motorStartDuration>1700</motorStartDuration>
+        <sounds>
+            <motorStart file="sounds/engine_start.ogg" linkNode="exhaustLeft" innerRadius="8" outerRadius="90" fadeOut="0.3">
+                <volume indoor="0.6" outdoor="1.1"/>
+            </motorStart>
+            <motorStop file="sounds/engine_stop.ogg" linkNode="exhaustLeft" innerRadius="8" outerRadius="90">
+                <volume indoor="0.6" outdoor="1.1"/>
+            </motorStop>
+            <motor file="sounds/engine_loop.ogg" linkNode="exhaustLeft" innerRadius="10" outerRadius="140" loops="0" fadeIn="0.4" fadeOut="0.4">
+                <volume indoor="0.6" outdoor="1.1">
+                    <modifier type="MOTOR_RPM_REAL" value="650" modifiedValue="0.65"/>
+                    <modifier type="MOTOR_RPM_REAL" value="2000" modifiedValue="1.15"/>
+                </volume>
+                <pitch indoor="1" outdoor="1">
+                    <modifier type="MOTOR_RPM_REAL" value="650" modifiedValue="0.8"/>
+                    <modifier type="MOTOR_RPM_REAL" value="2000" modifiedValue="2.1"/>
+                </pitch>
+            </motor>
+        </sounds>
+    </motorized>
+    <drivable>
+        <speedRotScale scale="60" offset="0.3"/>
+        <idleTurning allowed="true" lockDirection="false" maxSpeed="9" steeringFactor="60">
+            <wheel node="wheelReprLeft1" steeringAngle="-54.9" inverted="false"/>
+            <wheel node="wheelReprRight1" steeringAngle="54.9" inverted="true"/>
+            <wheel node="wheelReprLeft2" steeringAngle="-25.5" inverted="false"/>
+            <wheel node="wheelReprRight2" steeringAngle="25.5" inverted="true"/>
+            <wheel node="wheelReprLeft3" steeringAngle="25.3" inverted="false"/>
+            <wheel node="wheelReprRight3" steeringAngle="-25.3" inverted="true"/>
+            <wheel node="wheelReprLeft4" steeringAngle="55.0" inverted="false"/>
+            <wheel node="wheelReprRight4" steeringAngle="-55.0" inverted="true"/>
+        </idleTurning>
+    </drivable>
+    <fillUnit>
+        <fillUnitConfigurations>
+            <fillUnitConfiguration>
+                <fillUnits>
+                    <fillUnit unitTextOverride="$l10n_unit_literShort" showOnHud="false" showInShop="false" fillTypes="diesel" capacity="650">
+                        <exactFillRootNode node="exactFillRootNodeFuel"/>
+                    </fillUnit>
+                </fillUnits>
+            </fillUnitConfiguration>
+        </fillUnitConfigurations>
+    </fillUnit>
+    <enterable isTabbable="true">
+        <enterReferenceNode node="enterReferenceNode" interactionRadius="4"/>
+        <exitPoint node="exitPoint"/>
+        <cameras>
+            <camera node="outdoorCamera" rotatable="true" rotateNode="outdoorCameraTarget" limit="true" useWorldXZRotation="true" rotMinX="-1.4" rotMaxX="1" transMin="6" transMax="40" translation="0 0 11" rotation="-16 180 0"/>
+            <camera node="driverCamera" rotatable="true" limit="true" rotMinX="-0.6" rotMaxX="0.5" transMin="0" transMax="0" isInside="true"/>
+            <camera node="commanderCamera" rotatable="true" limit="true" rotMinX="-1.1" rotMaxX="0.6" transMin="0" transMax="0" isInside="true"/>
+        </cameras>
+    </enterable>
+    <cylindered>
+        <movingTools>
+            <controlGroups>
+                <controlGroup name="$l10n_marder_group"/>
+            </controlGroups>
+            <movingTool node="turret_rot" playSound="true">
+                <rotation rotationAxis="2" rotSpeed="40" rotAcceleration="70"/>
+                <controls axis="MARDER_TURRET" iconName="ARM_LEFTRIGHT" groupIndex="1"/>
+            </movingTool>
+            <movingTool node="gun_rot" playSound="true">
+                <rotation rotationAxis="1" rotSpeed="25" rotAcceleration="50" rotMin="-35" rotMax="15" startRot="0"/>
+                <controls axis="MARDER_GUN" iconName="ARM_UPDOWN" groupIndex="1" invertAxis="true"/>
+            </movingTool>
+        </movingTools>
+        <sounds>
+            <hydraulic file="sounds/turret_loop.ogg" linkNode="turret_rot" innerRadius="4" outerRadius="35" loops="0" fadeIn="0.15" fadeOut="0.25">
+                <volume indoor="0.7" outdoor="0.6"/>
+            </hydraulic>
+        </sounds>
+    </cylindered>
+    <lights>
+        <states>
+            <state lightTypes="0"/>
+        </states>
+        <beaconLights>
+            <beaconLight node="beaconLeft" filename="$data/shared/assets/beaconLights/lizard/beaconLight10.xml"/>
+            <beaconLight node="beaconRight" filename="$data/shared/assets/beaconLights/lizard/beaconLight10.xml"/>
+        </beaconLights>
+    </lights>
+    <marderExtras steeringDuration="0.42">
+        <light node="lightLow" type="low"/>
+        <light node="lightHighLeft" type="low"/>
+        <light node="lightHighRight" type="low"/>
+        <light node="highBeam" type="high"/>
+        <light node="tailLight" type="main"/>
+        <light node="brakeLight" type="brake"/>
+        <light node="reverseLight" type="reverse"/>
+        <light node="turnLightLeft" type="left"/>
+        <light node="turnLightLeftBack" type="left"/>
+        <light node="turnLightRight" type="right"/>
+        <light node="turnLightRightBack" type="right"/>
+        <light node="glowHeadLeft" type="main"/>
+        <light node="glowHeadRight" type="main"/>
+        <light node="glowTailLeft" type="main"/>
+        <light node="glowTailRight" type="main"/>
+        <light node="glowBrakeLeft" type="brake"/>
+        <light node="glowBrakeRight" type="brake"/>
+        <light node="glowReverseLeft" type="reverse"/>
+        <light node="glowReverseRight" type="reverse"/>
+        <light node="glowTurnFrontLeft" type="left"/>
+        <light node="glowTurnBackLeft" type="left"/>
+        <light node="glowTurnFrontRight" type="right"/>
+        <light node="glowTurnBackRight" type="right"/>
+    </marderExtras>
+    <honk>
+        <sound file="sounds/horn.ogg" linkNode="lightLow" innerRadius="10" outerRadius="110" loops="0" fadeOut="0.1">
+            <volume indoor="0.7" outdoor="1.2"/>
+        </sound>
+    </honk>
+    <ai>
+        <agent frontWheelNodes="wheelReprLeft1 wheelReprRight1"/>
+        <collisionTrigger useSize="true"/>
+    </ai>
+    <foliageBending>
+        <bendingNode minX="-1.65" maxX="1.65" minZ="-3.4" maxZ="3.4" yOffset="0.4"/>
+    </foliageBending>
+    <wearable wearDuration="480" workMultiplier="2" fieldMultiplier="2"/>
+    <i3dMappings>
+        <i3dMapping id="marder1A5A1_main_component1" node="0>"/>
+        <i3dMapping id="turret_rot" node="0>0|1"/>
+        <i3dMapping id="gun_rot" node="0>0|1|1"/>
+        <i3dMapping id="muzzle" node="0>0|1|1|1"/>
+        <i3dMapping id="peri_rot" node="0>0|1|2"/>
+        <i3dMapping id="mg_rot" node="0>0|1|3"/>
+        <i3dMapping id="commanderCamera" node="0>0|1|4"/>
+        <i3dMapping id="beaconLeft" node="0>0|1|5"/>
+        <i3dMapping id="beaconRight" node="0>0|1|6"/>
+        <i3dMapping id="wheelsLeft" node="0>0|2"/>
+        <i3dMapping id="roadWheelLeft1" node="0>0|2|0"/>
+        <i3dMapping id="roadWheelLeft2" node="0>0|2|1"/>
+        <i3dMapping id="roadWheelLeft3" node="0>0|2|2"/>
+        <i3dMapping id="roadWheelLeft4" node="0>0|2|3"/>
+        <i3dMapping id="roadWheelLeft5" node="0>0|2|4"/>
+        <i3dMapping id="roadWheelLeft6" node="0>0|2|5"/>
+        <i3dMapping id="idlerLeft" node="0>0|2|6"/>
+        <i3dMapping id="sprocketLeft" node="0>0|2|7"/>
+        <i3dMapping id="returnRollerLeft1" node="0>0|2|8"/>
+        <i3dMapping id="returnRollerLeft2" node="0>0|2|9"/>
+        <i3dMapping id="returnRollerLeft3" node="0>0|2|10"/>
+        <i3dMapping id="wheelsRight" node="0>0|3"/>
+        <i3dMapping id="roadWheelRight1" node="0>0|3|0"/>
+        <i3dMapping id="roadWheelRight2" node="0>0|3|1"/>
+        <i3dMapping id="roadWheelRight3" node="0>0|3|2"/>
+        <i3dMapping id="roadWheelRight4" node="0>0|3|3"/>
+        <i3dMapping id="roadWheelRight5" node="0>0|3|4"/>
+        <i3dMapping id="roadWheelRight6" node="0>0|3|5"/>
+        <i3dMapping id="idlerRight" node="0>0|3|6"/>
+        <i3dMapping id="sprocketRight" node="0>0|3|7"/>
+        <i3dMapping id="returnRollerRight1" node="0>0|3|8"/>
+        <i3dMapping id="returnRollerRight2" node="0>0|3|9"/>
+        <i3dMapping id="returnRollerRight3" node="0>0|3|10"/>
+        <i3dMapping id="trackLeft" node="0>0|4"/>
+        <i3dMapping id="trackRight" node="0>0|5"/>
+        <i3dMapping id="lights" node="0>0|6"/>
+        <i3dMapping id="glowHeadLeft" node="0>0|6|0"/>
+        <i3dMapping id="glowHeadRight" node="0>0|6|1"/>
+        <i3dMapping id="glowTurnFrontLeft" node="0>0|6|2"/>
+        <i3dMapping id="glowTurnFrontRight" node="0>0|6|3"/>
+        <i3dMapping id="glowTurnBackLeft" node="0>0|6|4"/>
+        <i3dMapping id="glowTurnBackRight" node="0>0|6|5"/>
+        <i3dMapping id="glowTailLeft" node="0>0|6|6"/>
+        <i3dMapping id="glowTailRight" node="0>0|6|7"/>
+        <i3dMapping id="glowBrakeLeft" node="0>0|6|8"/>
+        <i3dMapping id="glowBrakeRight" node="0>0|6|9"/>
+        <i3dMapping id="glowReverseLeft" node="0>0|6|10"/>
+        <i3dMapping id="glowReverseRight" node="0>0|6|11"/>
+        <i3dMapping id="tailLight" node="0>0|6|12"/>
+        <i3dMapping id="reverseLight" node="0>0|6|13"/>
+        <i3dMapping id="lightLow" node="0>0|6|14"/>
+        <i3dMapping id="lightHighLeft" node="0>0|6|15"/>
+        <i3dMapping id="lightHighRight" node="0>0|6|16"/>
+        <i3dMapping id="highBeam" node="0>0|6|17"/>
+        <i3dMapping id="brakeLight" node="0>0|6|18"/>
+        <i3dMapping id="turnLightLeft" node="0>0|6|19"/>
+        <i3dMapping id="turnLightRight" node="0>0|6|20"/>
+        <i3dMapping id="turnLightLeftBack" node="0>0|6|21"/>
+        <i3dMapping id="turnLightRightBack" node="0>0|6|22"/>
+        <i3dMapping id="helpers" node="0>0|7"/>
+        <i3dMapping id="enterReferenceNode" node="0>0|7|0"/>
+        <i3dMapping id="exitPoint" node="0>0|7|1"/>
+        <i3dMapping id="exhaustLeft" node="0>0|7|2"/>
+        <i3dMapping id="exhaustRight" node="0>0|7|3"/>
+        <i3dMapping id="steeringCenter" node="0>0|7|4"/>
+        <i3dMapping id="physicsWheels" node="0>0|8"/>
+        <i3dMapping id="wheelReprLeft1" node="0>0|8|0"/>
+        <i3dMapping id="wheelDriveLeft1" node="0>0|8|0|0"/>
+        <i3dMapping id="wheelReprRight1" node="0>0|8|1"/>
+        <i3dMapping id="wheelDriveRight1" node="0>0|8|1|0"/>
+        <i3dMapping id="wheelReprLeft2" node="0>0|8|2"/>
+        <i3dMapping id="wheelDriveLeft2" node="0>0|8|2|0"/>
+        <i3dMapping id="wheelReprRight2" node="0>0|8|3"/>
+        <i3dMapping id="wheelDriveRight2" node="0>0|8|3|0"/>
+        <i3dMapping id="wheelReprLeft3" node="0>0|8|4"/>
+        <i3dMapping id="wheelDriveLeft3" node="0>0|8|4|0"/>
+        <i3dMapping id="wheelReprRight3" node="0>0|8|5"/>
+        <i3dMapping id="wheelDriveRight3" node="0>0|8|5|0"/>
+        <i3dMapping id="wheelReprLeft4" node="0>0|8|6"/>
+        <i3dMapping id="wheelDriveLeft4" node="0>0|8|6|0"/>
+        <i3dMapping id="wheelReprRight4" node="0>0|8|7"/>
+        <i3dMapping id="wheelDriveRight4" node="0>0|8|7|0"/>
+        <i3dMapping id="cameras" node="0>0|9"/>
+        <i3dMapping id="outdoorCameraTarget" node="0>0|9|0"/>
+        <i3dMapping id="outdoorCamera" node="0>0|9|0|0"/>
+        <i3dMapping id="driverCamera" node="0>0|9|1"/>
+        <i3dMapping id="collisionTurret" node="0>1"/>
+        <i3dMapping id="exactFillRootNodeFuel" node="0>2"/>
+    </i3dMappings>
+</vehicle>

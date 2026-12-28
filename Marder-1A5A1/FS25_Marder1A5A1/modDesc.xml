@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="94">
+    <author>MetallFan470331</author>
+    <version>1.2.0.0</version>
+    <title>
+        <de>Marder 1 A5A1</de>
+        <en>Marder 1 A5A1</en>
+    </title>
+    <description>
+        <de><![CDATA[Schützenpanzer Marder 1 A5A1 als fahrbares Fahrzeug, ohne Schussfunktion.
+
+- drehbarer Turm, Rohr heben und senken
+- Taste X: Turm und Rohr zurück in die Ausgangsposition
+- drei Ansichten: außen, Fahrer an der Luke, Kommandant auf dem Turm
+- bewegte Ketten und Laufrollen
+- Fahrlicht, Fernlicht, Rücklicht, Bremslicht, Rückfahrlicht und Rundumleuchten
+- Blinker einzeln: Alt+1 links, Alt+2 rechts, Alt+3 Warnblinker
+- eigene Motor- und Turmgeräusche]]></de>
+        <en><![CDATA[Marder 1 A5A1 infantry fighting vehicle as a drivable vehicle, without any firing function.
+
+- rotating turret, gun elevation
+- X key: turret and gun back to the start position
+- three views: outside, driver at the hatch, commander on the turret
+- moving tracks and road wheels
+- headlights, high beam, tail, brake and reverse lights, beacons
+- turn signals: Alt+1 left, Alt+2 right, Alt+3 hazard
+- own engine and turret sounds]]></en>
+    </description>
+    <iconFilename>icon_marder1A5A1.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <l10n filenamePrefix="translations/translation"/>
+    <brands>
+        <brand name="RHEINMETALL" title="Rheinmetall" image="store/brand_rheinmetall.dds"/>
+    </brands>
+    <actions>
+        <action name="MARDER_TURRET" axisType="FULL" category="VEHICLE"/>
+        <action name="MARDER_GUN" axisType="FULL" category="VEHICLE"/>
+        <action name="MARDER_RESET" axisType="HALF" category="VEHICLE"/>
+        <action name="MARDER_BLINK_LEFT" axisType="HALF" category="VEHICLE"/>
+        <action name="MARDER_BLINK_RIGHT" axisType="HALF" category="VEHICLE"/>
+        <action name="MARDER_BLINK_HAZARD" axisType="HALF" category="VEHICLE"/>
+    </actions>
+    <inputBinding>
+        <actionBinding action="MARDER_TURRET">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_left" axisComponent="+"/>
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_right" axisComponent="-"/>
+        </actionBinding>
+        <actionBinding action="MARDER_GUN">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_up" axisComponent="+"/>
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_down" axisComponent="-"/>
+        </actionBinding>
+        <actionBinding action="MARDER_RESET">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_x"/>
+        </actionBinding>
+        <actionBinding action="MARDER_BLINK_LEFT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_1"/>
+        </actionBinding>
+        <actionBinding action="MARDER_BLINK_RIGHT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_2"/>
+        </actionBinding>
+        <actionBinding action="MARDER_BLINK_HAZARD">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_3"/>
+        </actionBinding>
+    </inputBinding>
+    <specializations>
+        <specialization name="marderTracks" className="MarderTracks" filename="scripts/MarderTracks.lua"/>
+        <specialization name="marderReset" className="MarderReset" filename="scripts/MarderReset.lua"/>
+        <specialization name="marderExtras" className="MarderExtras" filename="scripts/MarderExtras.lua"/>
+    </specializations>
+    <vehicleTypes>
+        <type name="marder1" parent="tractor" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+            <specialization name="FS25_Marder1A5A1.marderTracks"/>
+            <specialization name="FS25_Marder1A5A1.marderReset"/>
+            <specialization name="FS25_Marder1A5A1.marderExtras"/>
+        </type>
+    </vehicleTypes>
+    <storeItems>
+        <storeItem xmlFilename="marder1A5A1.xml"/>
+    </storeItems>
+</modDesc>

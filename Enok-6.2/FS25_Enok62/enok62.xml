@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<vehicle type="enok" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../shared/xml/schema/vehicle.xsd">
+    <annotation>Enok 6.2</annotation>
+    <storeData>
+        <name>Enok 6.2</name>
+        <specs>
+            <power>184</power>
+            <maxSpeed>95</maxSpeed>
+        </specs>
+        <functions>
+            <function>$l10n_enok_function</function>
+        </functions>
+        <image>store/store_enok62.dds</image>
+        <price>650000</price>
+        <lifetime>1200</lifetime>
+        <rotation>0</rotation>
+        <brand>ARTEC</brand>
+        <category>trucks</category>
+    </storeData>
+    <base>
+        <typeDesc>$l10n_enok_typeDesc</typeDesc>
+        <filename>enok62.i3d</filename>
+        <size width="2.2" length="4.8" height="2.4"/>
+        <components>
+            <component centerOfMass="0 0.65 0.05" solverIterationCount="20" mass="5480"/>
+        </components>
+        <schemaOverlay attacherJointPosition="0 0" name="TRUCK"/>
+        <mapHotspot type="TRUCK"/>
+    </base>
+    <wheels>
+        <wheelConfigurations>
+            <wheelConfiguration name="$l10n_configuration_valueDefault" saveId="WHEELS">
+                <wheels autoRotateBackSpeed="2.5">
+                    <wheel isLeft="true" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprLeft1" driveNode="wheelDriveLeft1" radius="0.47" width="0.32" mass="0.13" tireType="offRoad" rotSpeed="72" rotSpeedNeg="72" rotMax="36" rotMin="-36" restLoad="1.5" forcePointRatio="0.4" initialCompression="30" suspTravel="0.24" spring="21" damper="19" frictionScale="1.3"/>
+                    </wheel>
+                    <wheel isLeft="false" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprRight1" driveNode="wheelDriveRight1" radius="0.47" width="0.32" mass="0.13" tireType="offRoad" rotSpeed="72" rotSpeedNeg="72" rotMax="36" rotMin="-36" restLoad="1.5" forcePointRatio="0.4" initialCompression="30" suspTravel="0.24" spring="21" damper="19" frictionScale="1.3"/>
+                    </wheel>
+                    <wheel isLeft="true" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprLeft2" driveNode="wheelDriveLeft2" radius="0.47" width="0.32" mass="0.13" tireType="offRoad" restLoad="1.5" forcePointRatio="0.4" initialCompression="30" suspTravel="0.24" spring="21" damper="19" frictionScale="1.3"/>
+                    </wheel>
+                    <wheel isLeft="false" hasTireTracks="true" hasParticles="true">
+                        <physics repr="wheelReprRight2" driveNode="wheelDriveRight2" radius="0.47" width="0.32" mass="0.13" tireType="offRoad" restLoad="1.5" forcePointRatio="0.4" initialCompression="30" suspTravel="0.24" spring="21" damper="19" frictionScale="1.3"/>
+                    </wheel>
+                </wheels>
+            </wheelConfiguration>
+        </wheelConfigurations>
+    </wheels>
+    <enokReset>
+        <tool node="turret_rot" speed="40" acceleration="50"/>
+        <tool node="gun_rot" speed="25" acceleration="40"/>
+    </enokReset>
+    <designConfigurations title="$l10n_enok_station">
+        <designConfiguration name="$l10n_enok_stationNo" price="0"/>
+        <designConfiguration name="$l10n_enok_stationYes" price="150000" isDefault="true">
+            <objectChange node="turret_rot" visibilityActive="true" visibilityInactive="false"/>
+        </designConfiguration>
+    </designConfigurations>
+    <motorized statsType="truck">
+        <consumerConfigurations>
+            <consumerConfiguration>
+                <consumer fillUnitIndex="1" usage="22" fillType="diesel"/>
+            </consumerConfiguration>
+        </consumerConfigurations>
+        <differentialConfigurations>
+            <differentialConfiguration>
+                <differentials>
+                    <differential torqueRatio="0.5" maxSpeedRatio="1.8" wheelIndex1="1" wheelIndex2="2"/>
+                    <differential torqueRatio="0.5" maxSpeedRatio="1.8" wheelIndex1="3" wheelIndex2="4"/>
+                    <differential torqueRatio="0.5" maxSpeedRatio="1.3" differentialIndex1="1" differentialIndex2="2"/>
+                </differentials>
+            </differentialConfiguration>
+        </differentialConfigurations>
+        <motorConfigurations>
+            <motorConfiguration name="OM 642 V6 (135 kW)" hp="184" price="0" consumerConfigurationIndex="1">
+                <motor torqueScale="0.4" minRpm="700" maxRpm="3800" maxForwardSpeed="95" maxBackwardSpeed="28" brakeForce="9" lowBrakeForceScale="0.15" accelerationLimit="2" dampingRateScale="0.3">
+                    <torque rpm="700" torque="0.5"/>
+                    <torque rpm="1200" torque="0.85"/>
+                    <torque rpm="1600" torque="1.0"/>
+                    <torque rpm="2400" torque="1.0"/>
+                    <torque rpm="3200" torque="0.93"/>
+                    <torque rpm="3800" torque="0.848"/>
+                </motor>
+                <transmission autoGearChangeTime="0.6" gearChangeTime="0.3" startGearThreshold="0.5" axleRatio="1" name="$l10n_info_transmission_powerShift">
+                    <directionChange useGear="true" changeTime="0.5"/>
+                    <forwardGear maxSpeed="18" name="1"/>
+                    <forwardGear maxSpeed="33" name="2"/>
+                    <forwardGear maxSpeed="52" name="3"/>
+                    <forwardGear maxSpeed="74" name="4"/>
+                    <forwardGear maxSpeed="95" name="5"/>
+                    <backwardGear maxSpeed="14" name="R1"/>
+                    <backwardGear maxSpeed="28" name="R2"/>
+                </transmission>
+            </motorConfiguration>
+        </motorConfigurations>
+        <motorStartDuration>1300</motorStartDuration>
+        <sounds>
+            <motorStart file="sounds/engine_start.ogg" linkNode="exhaustLeft" innerRadius="8" outerRadius="90" fadeOut="0.3">
+                <volume indoor="0.6" outdoor="1.1"/>
+            </motorStart>
+            <motorStop file="sounds/engine_stop.ogg" linkNode="exhaustLeft" innerRadius="8" outerRadius="90">
+                <volume indoor="0.6" outdoor="1.1"/>
+            </motorStop>
+            <motor file="sounds/engine_loop.ogg" linkNode="exhaustLeft" innerRadius="10" outerRadius="140" loops="0" fadeIn="0.4" fadeOut="0.4">
+                <volume indoor="0.6" outdoor="1.1">
+                    <modifier type="MOTOR_RPM_REAL" value="700" modifiedValue="0.65"/>
+                    <modifier type="MOTOR_RPM_REAL" value="3800" modifiedValue="1.15"/>
+                </volume>
+                <pitch indoor="1" outdoor="1">
+                    <modifier type="MOTOR_RPM_REAL" value="700" modifiedValue="0.8"/>
+                    <modifier type="MOTOR_RPM_REAL" value="3800" modifiedValue="2.1"/>
+                </pitch>
+            </motor>
+        </sounds>
+    </motorized>
+    <drivable>
+        <speedRotScale scale="60" offset="0.3"/>
+    </drivable>
+    <fillUnit>
+        <fillUnitConfigurations>
+            <fillUnitConfiguration>
+                <fillUnits>
+                    <fillUnit unitTextOverride="$l10n_unit_literShort" showOnHud="false" showInShop="false" fillTypes="diesel" capacity="96">
+                        <exactFillRootNode node="exactFillRootNodeFuel"/>
+                    </fillUnit>
+                </fillUnits>
+            </fillUnitConfiguration>
+        </fillUnitConfigurations>
+    </fillUnit>
+    <enterable isTabbable="true">
+        <enterReferenceNode node="enterReferenceNode" interactionRadius="4"/>
+        <exitPoint node="exitPoint"/>
+        <cameras>
+            <camera node="outdoorCamera" rotatable="true" rotateNode="outdoorCameraTarget" limit="true" useWorldXZRotation="true" rotMinX="-1.4" rotMaxX="1" transMin="4" transMax="30" translation="0 0 8" rotation="-16 180 0"/>
+            <camera node="driverCamera" rotatable="true" limit="true" rotMinX="-0.6" rotMaxX="0.5" transMin="0" transMax="0" isInside="true"/>
+            <camera node="commanderCamera" rotatable="true" limit="true" rotMinX="-1.1" rotMaxX="0.6" transMin="0" transMax="0" isInside="true"/>
+        </cameras>
+    </enterable>
+    <cylindered>
+        <movingTools>
+            <controlGroups>
+                <controlGroup name="$l10n_enok_group"/>
+            </controlGroups>
+            <movingTool node="turret_rot" playSound="true">
+                <rotation rotationAxis="2" rotSpeed="40" rotAcceleration="70"/>
+                <controls axis="ENOK_TURRET" iconName="ARM_LEFTRIGHT" groupIndex="1"/>
+            </movingTool>
+            <movingTool node="gun_rot" playSound="true">
+                <rotation rotationAxis="1" rotSpeed="25" rotAcceleration="50" rotMin="-50" rotMax="10" startRot="0"/>
+                <controls axis="ENOK_GUN" iconName="ARM_UPDOWN" groupIndex="1" invertAxis="true"/>
+            </movingTool>
+        </movingTools>
+        <sounds>
+            <hydraulic file="sounds/turret_loop.ogg" linkNode="turret_rot" innerRadius="4" outerRadius="35" loops="0" fadeIn="0.15" fadeOut="0.25">
+                <volume indoor="0.7" outdoor="0.6"/>
+            </hydraulic>
+        </sounds>
+    </cylindered>
+    <lights>
+        <states>
+            <state lightTypes="0"/>
+        </states>
+        <beaconLights>
+            <beaconLight node="beaconLeft" filename="$data/shared/assets/beaconLights/lizard/beaconLight10.xml"/>
+            <beaconLight node="beaconRight" filename="$data/shared/assets/beaconLights/lizard/beaconLight10.xml"/>
+        </beaconLights>
+    </lights>
+    <enokExtras steeringDuration="0.5">
+        <light node="lightLow" type="low"/>
+        <light node="lightHighLeft" type="low"/>
+        <light node="lightHighRight" type="low"/>
+        <light node="highBeam" type="high"/>
+        <light node="tailLight" type="main"/>
+        <light node="brakeLight" type="brake"/>
+        <light node="reverseLight" type="reverse"/>
+        <light node="turnLightLeft" type="left"/>
+        <light node="turnLightLeftBack" type="left"/>
+        <light node="turnLightRight" type="right"/>
+        <light node="turnLightRightBack" type="right"/>
+        <light node="glowHeadLeft" type="main"/>
+        <light node="glowHeadRight" type="main"/>
+        <light node="glowTailLeft" type="main"/>
+        <light node="glowTailRight" type="main"/>
+        <light node="glowBrakeLeft" type="brake"/>
+        <light node="glowBrakeRight" type="brake"/>
+        <light node="glowReverseLeft" type="reverse"/>
+        <light node="glowReverseRight" type="reverse"/>
+        <light node="glowTurnFrontLeft" type="left"/>
+        <light node="glowTurnBackLeft" type="left"/>
+        <light node="glowTurnFrontRight" type="right"/>
+        <light node="glowTurnBackRight" type="right"/>
+    </enokExtras>
+    <honk>
+        <sound file="sounds/horn.ogg" linkNode="lightLow" innerRadius="10" outerRadius="110" loops="0" fadeOut="0.1">
+            <volume indoor="0.7" outdoor="1.2"/>
+        </sound>
+    </honk>
+    <ai>
+        <agent frontWheelNodes="wheelReprLeft1 wheelReprRight1"/>
+        <collisionTrigger useSize="true"/>
+    </ai>
+    <foliageBending>
+        <bendingNode minX="-1" maxX="1" minZ="-2.3" maxZ="2.1" yOffset="0.4"/>
+    </foliageBending>
+    <wearable wearDuration="480" workMultiplier="2" fieldMultiplier="2"/>
+    <i3dMappings>
+        <i3dMapping id="enok62_main_component1" node="0>"/>
+        <i3dMapping id="turret_rot" node="0>0|1"/>
+        <i3dMapping id="gun_rot" node="0>0|1|1"/>
+        <i3dMapping id="muzzle" node="0>0|1|1|1"/>
+        <i3dMapping id="commanderCamera" node="0>0|1|2"/>
+        <i3dMapping id="lights" node="0>0|2"/>
+        <i3dMapping id="glowHeadLeft" node="0>0|2|0"/>
+        <i3dMapping id="glowHeadRight" node="0>0|2|1"/>
+        <i3dMapping id="glowTurnFrontLeft" node="0>0|2|2"/>
+        <i3dMapping id="glowTurnFrontRight" node="0>0|2|3"/>
+        <i3dMapping id="glowTurnBackLeft" node="0>0|2|4"/>
+        <i3dMapping id="glowTurnBackRight" node="0>0|2|5"/>
+        <i3dMapping id="glowTailLeft" node="0>0|2|6"/>
+        <i3dMapping id="glowTailRight" node="0>0|2|7"/>
+        <i3dMapping id="glowBrakeLeft" node="0>0|2|8"/>
+        <i3dMapping id="glowBrakeRight" node="0>0|2|9"/>
+        <i3dMapping id="glowReverseLeft" node="0>0|2|10"/>
+        <i3dMapping id="glowReverseRight" node="0>0|2|11"/>
+        <i3dMapping id="tailLight" node="0>0|2|12"/>
+        <i3dMapping id="reverseLight" node="0>0|2|13"/>
+        <i3dMapping id="lightLow" node="0>0|2|14"/>
+        <i3dMapping id="lightHighLeft" node="0>0|2|15"/>
+        <i3dMapping id="lightHighRight" node="0>0|2|16"/>
+        <i3dMapping id="highBeam" node="0>0|2|17"/>
+        <i3dMapping id="brakeLight" node="0>0|2|18"/>
+        <i3dMapping id="turnLightLeft" node="0>0|2|19"/>
+        <i3dMapping id="turnLightRight" node="0>0|2|20"/>
+        <i3dMapping id="turnLightLeftBack" node="0>0|2|21"/>
+        <i3dMapping id="turnLightRightBack" node="0>0|2|22"/>
+        <i3dMapping id="helpers" node="0>0|3"/>
+        <i3dMapping id="beaconLeft" node="0>0|3|0"/>
+        <i3dMapping id="beaconRight" node="0>0|3|1"/>
+        <i3dMapping id="enterReferenceNode" node="0>0|3|2"/>
+        <i3dMapping id="exitPoint" node="0>0|3|3"/>
+        <i3dMapping id="exhaustLeft" node="0>0|3|4"/>
+        <i3dMapping id="exhaustRight" node="0>0|3|5"/>
+        <i3dMapping id="steeringCenter" node="0>0|3|6"/>
+        <i3dMapping id="physicsWheels" node="0>0|4"/>
+        <i3dMapping id="wheelReprLeft1" node="0>0|4|0"/>
+        <i3dMapping id="wheelDriveLeft1" node="0>0|4|0|0"/>
+        <i3dMapping id="wheelReprRight1" node="0>0|4|1"/>
+        <i3dMapping id="wheelDriveRight1" node="0>0|4|1|0"/>
+        <i3dMapping id="wheelReprLeft2" node="0>0|4|2"/>
+        <i3dMapping id="wheelDriveLeft2" node="0>0|4|2|0"/>
+        <i3dMapping id="wheelReprRight2" node="0>0|4|3"/>
+        <i3dMapping id="wheelDriveRight2" node="0>0|4|3|0"/>
+        <i3dMapping id="cameras" node="0>0|5"/>
+        <i3dMapping id="outdoorCameraTarget" node="0>0|5|0"/>
+        <i3dMapping id="outdoorCamera" node="0>0|5|0|0"/>
+        <i3dMapping id="driverCamera" node="0>0|5|1"/>
+        <i3dMapping id="collisionUpper" node="0>1"/>
+        <i3dMapping id="collisionTurret" node="0>2"/>
+        <i3dMapping id="exactFillRootNodeFuel" node="0>3"/>
+    </i3dMappings>
+</vehicle>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <elements>
+        <e k="input_LEOPARD_TURRET" v="Turret left / right"/>
+        <e k="input_LEOPARD_TURRET_1" v="Turret left"/>
+        <e k="input_LEOPARD_TURRET_2" v="Turret right"/>
+        <e k="input_LEOPARD_GUN" v="Raise / lower gun"/>
+        <e k="input_LEOPARD_GUN_1" v="Raise gun"/>
+        <e k="input_LEOPARD_GUN_2" v="Lower gun"/>
+        <e k="input_LEOPARD_RESET" v="Reset turret and gun"/>
+        <e k="leopard_group" v="Turret control"/>
+        <e k="leopard_function" v="Main battle tank with rotating turret and elevating gun. Cannot fire."/>
+        <e k="leopard_typeDesc" v="Main battle tank"/>
+        <e k="input_LEOPARD_BLINK_LEFT" v="Turn signal left"/>
+        <e k="input_LEOPARD_BLINK_RIGHT" v="Turn signal right"/>
+        <e k="input_LEOPARD_BLINK_HAZARD" v="Hazard lights"/>
+    </elements>
+</l10n>

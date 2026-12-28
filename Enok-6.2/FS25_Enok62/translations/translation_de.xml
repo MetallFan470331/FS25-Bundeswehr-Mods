@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <elements>
+        <e k="input_ENOK_TURRET" v="Waffenstation links / rechts"/>
+        <e k="input_ENOK_TURRET_1" v="Waffenstation links"/>
+        <e k="input_ENOK_TURRET_2" v="Waffenstation rechts"/>
+        <e k="input_ENOK_GUN" v="Waffe heben / senken"/>
+        <e k="input_ENOK_GUN_1" v="Waffe heben"/>
+        <e k="input_ENOK_GUN_2" v="Waffe senken"/>
+        <e k="input_ENOK_RESET" v="Waffenstation und Waffe zurückstellen"/>
+        <e k="enok_group" v="Waffenstation"/>
+        <e k="enok_function" v="Geschütztes Patrouillenfahrzeug, wahlweise mit drehbarer Waffenstation. Nicht schussfähig."/>
+        <e k="enok_typeDesc" v="Geschütztes Fahrzeug"/>
+        <e k="input_ENOK_BLINK_LEFT" v="Blinker links"/>
+        <e k="input_ENOK_BLINK_RIGHT" v="Blinker rechts"/>
+        <e k="input_ENOK_BLINK_HAZARD" v="Warnblinker"/>
+        <e k="enok_station" v="Waffenstation"/>
+        <e k="enok_stationNo" v="Ohne Waffenstation"/>
+        <e k="enok_stationYes" v="Mit Waffenstation"/>
+    </elements>
+</l10n>
