@@ -1,0 +1,24 @@
+name: Bug report or idea
+description: Report a problem or suggest an improvement
+body:
+  - type: dropdown
+    id: vehicle
+    attributes:
+      label: Vehicle
+      options: [Leopard 2 A7V, Marder 1 A5A1, Puma S1, Boxer Schakal, Enok 6.2, All or general]
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: What is it about?
+      description: For bugs, please add the log.txt.
+    validations:
+      required: true
+  - type: checkboxes
+    id: human
+    attributes:
+      label: Confirmation
+      options:
+        - label: I wrote this myself. It is not automated or AI-generated.
+          required: true

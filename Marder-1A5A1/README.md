@@ -1,0 +1,69 @@
+# Marder 1 A5A1
+
+Infantry fighting vehicle of the Bundeswehr (German Armed Forces) as a drivable mod for Farming Simulator 25. It cannot fire.
+
+> **Note:** This mod may still have bugs and performance issues, and I currently don't have the time to finish it. If you have an idea how to fix something, please let me know!
+
+## Pictures
+
+Click a picture to open it in 4K.
+
+| Front | Rear | Side |
+|---|---|---|
+| [![Marder 1 A5A1, front view](../images/preview/marder-front.jpg)](../images/marder-front.jpg) | [![Marder 1 A5A1, rear view](../images/preview/marder-rear.jpg)](../images/marder-rear.jpg) | [![Marder 1 A5A1, side view](../images/preview/marder-side.jpg)](../images/marder-side.jpg) |
+
+| Head-on | Tail | Top |
+|---|---|---|
+| [![Marder 1 A5A1, head-on view](../images/preview/marder-head-on.jpg)](../images/marder-head-on.jpg) | [![Marder 1 A5A1, tail view](../images/preview/marder-tail.jpg)](../images/marder-tail.jpg) | [![Marder 1 A5A1, top view](../images/preview/marder-top.jpg)](../images/marder-top.jpg) |
+
+## The real vehicle
+
+| | |
+|---|---|
+| Type | Infantry fighting vehicle |
+| Manufacturer | Rheinmetall |
+| Crew | 9 soldiers in total |
+| Combat weight | 38.5 t |
+| Length | 6.88 m |
+| Width | 3.38 m |
+| Engine | 600 PS, or 750 PS with the newer Liebherr engine |
+| Main gun | 20 mm autocannon |
+| Missile | MELLS |
+
+Rounded figures from public sources.
+
+## In the game
+
+| | |
+|---|---|
+| Version | 1.2 |
+| Power | 750 PS |
+| Top speed | 65 km/h |
+| Drive | Tracks |
+| Shop price | 2,500,000 |
+
+The interior is not modelled. The driver camera sits outside the hatch.
+
+## Controls
+
+| Key | Function |
+|---|---|
+| Alt + Left / Right arrow | Rotate turret |
+| Alt + Up / Down arrow | Raise / lower the gun |
+| X | Return turret and gun to the start position |
+| F | Lights on / off |
+| Alt + 1 / Alt + 2 | Left / right indicator |
+| Alt + 3 | Hazard lights |
+
+All keys can be changed in the game.
+
+## Files
+
+- `FS25_Marder1A5A1`: the mod. To install it, see the [main README](../README.md#installation).
+- `Blender`: the 3D model for Blender, plus FBX and textures.
+
+## Legal
+
+Unofficial, non-commercial fan project. The real vehicle was designed by its manufacturer, and all rights to that design stay with the manufacturer. Vehicle and company names are trademarks or product names of their respective owners and are only used to describe what the model shows. See [Trademarks and legal basis](../README.md#trademarks-and-legal-basis).
+
+Licence for my own work: [CC BY-NC 4.0](../LICENSE).
