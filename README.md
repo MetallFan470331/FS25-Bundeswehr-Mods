@@ -6,7 +6,9 @@ Bundeswehr (German Armed Forces) vehicles for Farming Simulator 25: Leopard 2 A7
 
 Fahrzeuge der Bundeswehr für den Landwirtschafts-Simulator 25. Fahrbar, mit drehbarem Turm, Licht und eigenem Motorsound. Keines der Fahrzeuge kann schießen.
 
-> **Hinweis:** Die Mods können noch Fehler haben, und ich habe aktuell keine Zeit, sie fertig zu bauen. / These mods may still have issues, and I currently don't have the time to finish them.
+> **Hinweis:** Die Mods können noch Fehler und **Performance-Probleme** haben, und ich habe aktuell keine Zeit, sie fertig zu bauen. Wenn du eine Idee hast, wie man das behebt, sag mir gern Bescheid!
+>
+> **Note:** These mods may still have bugs and **performance issues**, and I currently don't have the time to finish them. If you have an idea how to fix them, please let me know!
 
 | Fahrzeug | Version | Leistung | Antrieb |
 |---|---|---|---|
@@ -87,9 +89,11 @@ Jeder Fahrzeugordner enthält die Mod (`FS25_...`) und das Modell für Blender (
 
 **Die Mods können noch Fehler haben. Ich habe aktuell keine Zeit, sie fertig zu bauen.** Lenkung, Licht und Blinker wurden zuletzt geändert und sind im Spiel noch nicht vollständig getestet.
 
+**Performance:** Die Modelle sind sehr detailliert und können das Spiel bremsen, vor allem mit mehreren Fahrzeugen gleichzeitig. Ideen zur Verbesserung sind sehr willkommen, gern als Issue oder Pull Request.
+
 Fehler kannst du gern unter **Issues** melden, am besten mit der Datei `log.txt` aus `Dokumente\My Games\FarmingSimulator2025`. Eine schnelle Antwort kann ich nicht versprechen.
 
-**English:** These mods may still have issues. I currently don't have the time to finish them. Feel free to report problems under **Issues**, but please don't expect a quick fix.
+**English:** These mods may still have issues. The models are very detailed and can slow the game down, especially with several vehicles at once. I currently don't have the time to finish them. Ideas and pull requests are very welcome. Feel free to report problems under **Issues**, but please don't expect a quick fix.
 
 ## Lizenz
 
