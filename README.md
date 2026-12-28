@@ -136,6 +136,8 @@ This project is not connected with the Bundeswehr, GIANTS Software or any manufa
 
 Copyright (c) 2026 MetallFan470331. Licensed under [CC BY-NC 4.0](LICENSE): free to use, modify and share with credit to MetallFan470331, no commercial use. The licence covers only my own work, not the trademarks or designs of others.
 
+**Contact:** for questions about the licence, please open an issue.
+
 ## Credits
 
 Made by MetallFan470331, with Claude Opus 5.6 (medium) by Anthropic as a helper.
