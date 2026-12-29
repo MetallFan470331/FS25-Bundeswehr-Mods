@@ -18,11 +18,11 @@ The Enok comes in two variants, with and without weapon station.
 
 ## Installation
 
-1. Download the ZIP of the vehicle from **Releases**. Do not unpack it.
+1. Download the ZIP of the vehicle from the [latest release](https://github.com/MetallFan470331/FS25-Bundeswehr-Mods/releases/latest). Do not unpack it.
 2. Put the ZIP into `Documents\My Games\FarmingSimulator2025\mods`.
 3. Activate the mod when you load your savegame and buy the vehicle in the shop.
 
-No release available? Zip the **contents** of the `FS25_...` folder yourself. `modDesc.xml` must be at the top level of the ZIP, and the ZIP must have the same name as the folder.
+To build it yourself, zip the **contents** of the `FS25_...` folder. `modDesc.xml` must be at the top level of the ZIP, and the ZIP must have the same name as the folder.
 
 ## Controls
 
