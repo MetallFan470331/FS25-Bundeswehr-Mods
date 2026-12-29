@@ -155,7 +155,7 @@ Report problems under **Issues**, ideally with the `log.txt` from `Documents\My 
 
 ## Contributing
 
-Ideas and bug reports from people are welcome. **Please no automated or AI-generated issues, comments or pull requests.** They will be closed. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Ideas, bug reports and pull requests are welcome. **You may use AI** to write your text or to work out a fix, as long as a person is behind it. Fully automated bot contributions will be closed. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Trademarks and legal basis
 

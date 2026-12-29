@@ -1,8 +1,12 @@
 # Contributing
 
-Ideas, bug reports and performance tips from people are welcome. Please open an issue.
+Ideas, bug reports, performance tips and pull requests are welcome.
 
-**Please no automated or AI-generated issues, comments or pull requests.** Such contributions will be closed without a reply.
+## Using AI
+
+**You may use AI**, for example to word your text, suggest a solution or work out a fix. Please read and check the result yourself before you post it.
+
+**No spam from bots:** issues, comments or pull requests that an AI or a bot posts on its own, without a person behind them, will be closed without a reply.
 
 ## Who works on this
 

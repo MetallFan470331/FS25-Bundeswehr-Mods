@@ -20,5 +20,5 @@ body:
     attributes:
       label: Confirmation
       options:
-        - label: I wrote this myself. It is not automated or AI-generated.
+        - label: I am a person and have checked this text myself. Using AI as a tool is fine.
           required: true
