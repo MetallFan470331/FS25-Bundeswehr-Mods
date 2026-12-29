@@ -45,63 +45,105 @@ Click a picture to open it in 4K.
 
 ### Leopard 2 A7V
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Leopard 2 A7V, front view](images/preview/leopard-front.jpg)](images/leopard-front.jpg) | [![Leopard 2 A7V, rear view](images/preview/leopard-rear.jpg)](images/leopard-rear.jpg) | [![Leopard 2 A7V, side view](images/preview/leopard-side.jpg)](images/leopard-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Leopard 2 A7V, head-on view](images/preview/leopard-head-on.jpg)](images/leopard-head-on.jpg) | [![Leopard 2 A7V, tail view](images/preview/leopard-tail.jpg)](images/leopard-tail.jpg) | [![Leopard 2 A7V, top view](images/preview/leopard-top.jpg)](images/leopard-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="images/leopard-front.jpg"><img src="images/preview/leopard-front.jpg" width="400" alt="Leopard 2 A7V, front view"></a></td>
+<td width="33%"><a href="images/leopard-rear.jpg"><img src="images/preview/leopard-rear.jpg" width="400" alt="Leopard 2 A7V, rear view"></a></td>
+<td width="33%"><a href="images/leopard-side.jpg"><img src="images/preview/leopard-side.jpg" width="400" alt="Leopard 2 A7V, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="images/leopard-head-on.jpg"><img src="images/preview/leopard-head-on.jpg" width="400" alt="Leopard 2 A7V, head-on view"></a></td>
+<td width="33%"><a href="images/leopard-tail.jpg"><img src="images/preview/leopard-tail.jpg" width="400" alt="Leopard 2 A7V, tail view"></a></td>
+<td width="33%"><a href="images/leopard-top.jpg"><img src="images/preview/leopard-top.jpg" width="400" alt="Leopard 2 A7V, top view"></a></td>
+</tr>
+</table>
 
 ### Marder 1 A5A1
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Marder 1 A5A1, front view](images/preview/marder-front.jpg)](images/marder-front.jpg) | [![Marder 1 A5A1, rear view](images/preview/marder-rear.jpg)](images/marder-rear.jpg) | [![Marder 1 A5A1, side view](images/preview/marder-side.jpg)](images/marder-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Marder 1 A5A1, head-on view](images/preview/marder-head-on.jpg)](images/marder-head-on.jpg) | [![Marder 1 A5A1, tail view](images/preview/marder-tail.jpg)](images/marder-tail.jpg) | [![Marder 1 A5A1, top view](images/preview/marder-top.jpg)](images/marder-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="images/marder-front.jpg"><img src="images/preview/marder-front.jpg" width="400" alt="Marder 1 A5A1, front view"></a></td>
+<td width="33%"><a href="images/marder-rear.jpg"><img src="images/preview/marder-rear.jpg" width="400" alt="Marder 1 A5A1, rear view"></a></td>
+<td width="33%"><a href="images/marder-side.jpg"><img src="images/preview/marder-side.jpg" width="400" alt="Marder 1 A5A1, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="images/marder-head-on.jpg"><img src="images/preview/marder-head-on.jpg" width="400" alt="Marder 1 A5A1, head-on view"></a></td>
+<td width="33%"><a href="images/marder-tail.jpg"><img src="images/preview/marder-tail.jpg" width="400" alt="Marder 1 A5A1, tail view"></a></td>
+<td width="33%"><a href="images/marder-top.jpg"><img src="images/preview/marder-top.jpg" width="400" alt="Marder 1 A5A1, top view"></a></td>
+</tr>
+</table>
 
 ### Puma S1
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Puma S1, front view](images/preview/puma-front.jpg)](images/puma-front.jpg) | [![Puma S1, rear view](images/preview/puma-rear.jpg)](images/puma-rear.jpg) | [![Puma S1, side view](images/preview/puma-side.jpg)](images/puma-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Puma S1, head-on view](images/preview/puma-head-on.jpg)](images/puma-head-on.jpg) | [![Puma S1, tail view](images/preview/puma-tail.jpg)](images/puma-tail.jpg) | [![Puma S1, top view](images/preview/puma-top.jpg)](images/puma-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="images/puma-front.jpg"><img src="images/preview/puma-front.jpg" width="400" alt="Puma S1, front view"></a></td>
+<td width="33%"><a href="images/puma-rear.jpg"><img src="images/preview/puma-rear.jpg" width="400" alt="Puma S1, rear view"></a></td>
+<td width="33%"><a href="images/puma-side.jpg"><img src="images/preview/puma-side.jpg" width="400" alt="Puma S1, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="images/puma-head-on.jpg"><img src="images/preview/puma-head-on.jpg" width="400" alt="Puma S1, head-on view"></a></td>
+<td width="33%"><a href="images/puma-tail.jpg"><img src="images/preview/puma-tail.jpg" width="400" alt="Puma S1, tail view"></a></td>
+<td width="33%"><a href="images/puma-top.jpg"><img src="images/preview/puma-top.jpg" width="400" alt="Puma S1, top view"></a></td>
+</tr>
+</table>
 
 ### Boxer Schakal
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Boxer Schakal, front view](images/preview/boxer-front.jpg)](images/boxer-front.jpg) | [![Boxer Schakal, rear view](images/preview/boxer-rear.jpg)](images/boxer-rear.jpg) | [![Boxer Schakal, side view](images/preview/boxer-side.jpg)](images/boxer-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Boxer Schakal, head-on view](images/preview/boxer-head-on.jpg)](images/boxer-head-on.jpg) | [![Boxer Schakal, tail view](images/preview/boxer-tail.jpg)](images/boxer-tail.jpg) | [![Boxer Schakal, top view](images/preview/boxer-top.jpg)](images/boxer-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="images/boxer-front.jpg"><img src="images/preview/boxer-front.jpg" width="400" alt="Boxer Schakal, front view"></a></td>
+<td width="33%"><a href="images/boxer-rear.jpg"><img src="images/preview/boxer-rear.jpg" width="400" alt="Boxer Schakal, rear view"></a></td>
+<td width="33%"><a href="images/boxer-side.jpg"><img src="images/preview/boxer-side.jpg" width="400" alt="Boxer Schakal, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="images/boxer-head-on.jpg"><img src="images/preview/boxer-head-on.jpg" width="400" alt="Boxer Schakal, head-on view"></a></td>
+<td width="33%"><a href="images/boxer-tail.jpg"><img src="images/preview/boxer-tail.jpg" width="400" alt="Boxer Schakal, tail view"></a></td>
+<td width="33%"><a href="images/boxer-top.jpg"><img src="images/preview/boxer-top.jpg" width="400" alt="Boxer Schakal, top view"></a></td>
+</tr>
+</table>
 
 ### Enok 6.2 with weapon station
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Enok 6.2 with weapon station, front view](images/preview/enok-front.jpg)](images/enok-front.jpg) | [![Enok 6.2 with weapon station, rear view](images/preview/enok-rear.jpg)](images/enok-rear.jpg) | [![Enok 6.2 with weapon station, side view](images/preview/enok-side.jpg)](images/enok-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Enok 6.2 with weapon station, head-on view](images/preview/enok-head-on.jpg)](images/enok-head-on.jpg) | [![Enok 6.2 with weapon station, tail view](images/preview/enok-tail.jpg)](images/enok-tail.jpg) | [![Enok 6.2 with weapon station, top view](images/preview/enok-top.jpg)](images/enok-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="images/enok-front.jpg"><img src="images/preview/enok-front.jpg" width="400" alt="Enok 6.2 with weapon station, front view"></a></td>
+<td width="33%"><a href="images/enok-rear.jpg"><img src="images/preview/enok-rear.jpg" width="400" alt="Enok 6.2 with weapon station, rear view"></a></td>
+<td width="33%"><a href="images/enok-side.jpg"><img src="images/preview/enok-side.jpg" width="400" alt="Enok 6.2 with weapon station, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="images/enok-head-on.jpg"><img src="images/preview/enok-head-on.jpg" width="400" alt="Enok 6.2 with weapon station, head-on view"></a></td>
+<td width="33%"><a href="images/enok-tail.jpg"><img src="images/preview/enok-tail.jpg" width="400" alt="Enok 6.2 with weapon station, tail view"></a></td>
+<td width="33%"><a href="images/enok-top.jpg"><img src="images/preview/enok-top.jpg" width="400" alt="Enok 6.2 with weapon station, top view"></a></td>
+</tr>
+</table>
 
 ### Enok 6.2 without weapon station
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Enok 6.2 without weapon station, front view](images/preview/enok-unarmed-front.jpg)](images/enok-unarmed-front.jpg) | [![Enok 6.2 without weapon station, rear view](images/preview/enok-unarmed-rear.jpg)](images/enok-unarmed-rear.jpg) | [![Enok 6.2 without weapon station, side view](images/preview/enok-unarmed-side.jpg)](images/enok-unarmed-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Enok 6.2 without weapon station, head-on view](images/preview/enok-unarmed-head-on.jpg)](images/enok-unarmed-head-on.jpg) | [![Enok 6.2 without weapon station, tail view](images/preview/enok-unarmed-tail.jpg)](images/enok-unarmed-tail.jpg) | [![Enok 6.2 without weapon station, top view](images/preview/enok-unarmed-top.jpg)](images/enok-unarmed-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="images/enok-unarmed-front.jpg"><img src="images/preview/enok-unarmed-front.jpg" width="400" alt="Enok 6.2 without weapon station, front view"></a></td>
+<td width="33%"><a href="images/enok-unarmed-rear.jpg"><img src="images/preview/enok-unarmed-rear.jpg" width="400" alt="Enok 6.2 without weapon station, rear view"></a></td>
+<td width="33%"><a href="images/enok-unarmed-side.jpg"><img src="images/preview/enok-unarmed-side.jpg" width="400" alt="Enok 6.2 without weapon station, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="images/enok-unarmed-head-on.jpg"><img src="images/preview/enok-unarmed-head-on.jpg" width="400" alt="Enok 6.2 without weapon station, head-on view"></a></td>
+<td width="33%"><a href="images/enok-unarmed-tail.jpg"><img src="images/preview/enok-unarmed-tail.jpg" width="400" alt="Enok 6.2 without weapon station, tail view"></a></td>
+<td width="33%"><a href="images/enok-unarmed-top.jpg"><img src="images/preview/enok-unarmed-top.jpg" width="400" alt="Enok 6.2 without weapon station, top view"></a></td>
+</tr>
+</table>
 
 ## Status and known issues
 
@@ -140,4 +182,4 @@ Copyright (c) 2026 MetallFan470331. Licensed under [CC BY-NC 4.0](LICENSE): free
 
 ## Credits
 
-Made by MetallFan470331, with Claude Opus 5.6 (medium) by Anthropic as a helper.
+Made by MetallFan470331 and Claude.

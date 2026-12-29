@@ -8,13 +8,20 @@ Wheeled infantry fighting vehicle (Boxer RCT30) of the Bundeswehr (German Armed 
 
 Click a picture to open it in 4K.
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Boxer Schakal, front view](../images/preview/boxer-front.jpg)](../images/boxer-front.jpg) | [![Boxer Schakal, rear view](../images/preview/boxer-rear.jpg)](../images/boxer-rear.jpg) | [![Boxer Schakal, side view](../images/preview/boxer-side.jpg)](../images/boxer-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Boxer Schakal, head-on view](../images/preview/boxer-head-on.jpg)](../images/boxer-head-on.jpg) | [![Boxer Schakal, tail view](../images/preview/boxer-tail.jpg)](../images/boxer-tail.jpg) | [![Boxer Schakal, top view](../images/preview/boxer-top.jpg)](../images/boxer-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="../images/boxer-front.jpg"><img src="../images/preview/boxer-front.jpg" width="400" alt="Boxer Schakal, front view"></a></td>
+<td width="33%"><a href="../images/boxer-rear.jpg"><img src="../images/preview/boxer-rear.jpg" width="400" alt="Boxer Schakal, rear view"></a></td>
+<td width="33%"><a href="../images/boxer-side.jpg"><img src="../images/preview/boxer-side.jpg" width="400" alt="Boxer Schakal, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="../images/boxer-head-on.jpg"><img src="../images/preview/boxer-head-on.jpg" width="400" alt="Boxer Schakal, head-on view"></a></td>
+<td width="33%"><a href="../images/boxer-tail.jpg"><img src="../images/preview/boxer-tail.jpg" width="400" alt="Boxer Schakal, tail view"></a></td>
+<td width="33%"><a href="../images/boxer-top.jpg"><img src="../images/preview/boxer-top.jpg" width="400" alt="Boxer Schakal, top view"></a></td>
+</tr>
+</table>
 
 ## The real vehicle
 

@@ -6,8 +6,7 @@ Ideas, bug reports and performance tips from people are welcome. Please open an 
 
 ## Who works on this
 
-- **MetallFan470331**: author and maintainer, in his free time
-- **Claude Opus 5.6 (medium) by Anthropic**: helper, used only by MetallFan470331
+MetallFan470331 and Claude.
 
 ## Bug reports
 

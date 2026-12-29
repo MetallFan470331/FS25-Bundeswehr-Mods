@@ -8,13 +8,20 @@ Infantry fighting vehicle of the Bundeswehr (German Armed Forces) as a drivable 
 
 Click a picture to open it in 4K.
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Puma S1, front view](../images/preview/puma-front.jpg)](../images/puma-front.jpg) | [![Puma S1, rear view](../images/preview/puma-rear.jpg)](../images/puma-rear.jpg) | [![Puma S1, side view](../images/preview/puma-side.jpg)](../images/puma-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Puma S1, head-on view](../images/preview/puma-head-on.jpg)](../images/puma-head-on.jpg) | [![Puma S1, tail view](../images/preview/puma-tail.jpg)](../images/puma-tail.jpg) | [![Puma S1, top view](../images/preview/puma-top.jpg)](../images/puma-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="../images/puma-front.jpg"><img src="../images/preview/puma-front.jpg" width="400" alt="Puma S1, front view"></a></td>
+<td width="33%"><a href="../images/puma-rear.jpg"><img src="../images/preview/puma-rear.jpg" width="400" alt="Puma S1, rear view"></a></td>
+<td width="33%"><a href="../images/puma-side.jpg"><img src="../images/preview/puma-side.jpg" width="400" alt="Puma S1, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="../images/puma-head-on.jpg"><img src="../images/preview/puma-head-on.jpg" width="400" alt="Puma S1, head-on view"></a></td>
+<td width="33%"><a href="../images/puma-tail.jpg"><img src="../images/preview/puma-tail.jpg" width="400" alt="Puma S1, tail view"></a></td>
+<td width="33%"><a href="../images/puma-top.jpg"><img src="../images/preview/puma-top.jpg" width="400" alt="Puma S1, top view"></a></td>
+</tr>
+</table>
 
 ## The real vehicle
 

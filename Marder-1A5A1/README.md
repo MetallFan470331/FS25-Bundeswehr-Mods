@@ -8,13 +8,20 @@ Infantry fighting vehicle of the Bundeswehr (German Armed Forces) as a drivable 
 
 Click a picture to open it in 4K.
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Marder 1 A5A1, front view](../images/preview/marder-front.jpg)](../images/marder-front.jpg) | [![Marder 1 A5A1, rear view](../images/preview/marder-rear.jpg)](../images/marder-rear.jpg) | [![Marder 1 A5A1, side view](../images/preview/marder-side.jpg)](../images/marder-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Marder 1 A5A1, head-on view](../images/preview/marder-head-on.jpg)](../images/marder-head-on.jpg) | [![Marder 1 A5A1, tail view](../images/preview/marder-tail.jpg)](../images/marder-tail.jpg) | [![Marder 1 A5A1, top view](../images/preview/marder-top.jpg)](../images/marder-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="../images/marder-front.jpg"><img src="../images/preview/marder-front.jpg" width="400" alt="Marder 1 A5A1, front view"></a></td>
+<td width="33%"><a href="../images/marder-rear.jpg"><img src="../images/preview/marder-rear.jpg" width="400" alt="Marder 1 A5A1, rear view"></a></td>
+<td width="33%"><a href="../images/marder-side.jpg"><img src="../images/preview/marder-side.jpg" width="400" alt="Marder 1 A5A1, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="../images/marder-head-on.jpg"><img src="../images/preview/marder-head-on.jpg" width="400" alt="Marder 1 A5A1, head-on view"></a></td>
+<td width="33%"><a href="../images/marder-tail.jpg"><img src="../images/preview/marder-tail.jpg" width="400" alt="Marder 1 A5A1, tail view"></a></td>
+<td width="33%"><a href="../images/marder-top.jpg"><img src="../images/preview/marder-top.jpg" width="400" alt="Marder 1 A5A1, top view"></a></td>
+</tr>
+</table>
 
 ## The real vehicle
 

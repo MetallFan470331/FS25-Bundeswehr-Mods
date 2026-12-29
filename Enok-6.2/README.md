@@ -10,23 +10,37 @@ Click a picture to open it in 4K.
 
 ### With weapon station
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Enok 6.2 with weapon station, front view](../images/preview/enok-front.jpg)](../images/enok-front.jpg) | [![Enok 6.2 with weapon station, rear view](../images/preview/enok-rear.jpg)](../images/enok-rear.jpg) | [![Enok 6.2 with weapon station, side view](../images/preview/enok-side.jpg)](../images/enok-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Enok 6.2 with weapon station, head-on view](../images/preview/enok-head-on.jpg)](../images/enok-head-on.jpg) | [![Enok 6.2 with weapon station, tail view](../images/preview/enok-tail.jpg)](../images/enok-tail.jpg) | [![Enok 6.2 with weapon station, top view](../images/preview/enok-top.jpg)](../images/enok-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="../images/enok-front.jpg"><img src="../images/preview/enok-front.jpg" width="400" alt="Enok 6.2 with weapon station, front view"></a></td>
+<td width="33%"><a href="../images/enok-rear.jpg"><img src="../images/preview/enok-rear.jpg" width="400" alt="Enok 6.2 with weapon station, rear view"></a></td>
+<td width="33%"><a href="../images/enok-side.jpg"><img src="../images/preview/enok-side.jpg" width="400" alt="Enok 6.2 with weapon station, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="../images/enok-head-on.jpg"><img src="../images/preview/enok-head-on.jpg" width="400" alt="Enok 6.2 with weapon station, head-on view"></a></td>
+<td width="33%"><a href="../images/enok-tail.jpg"><img src="../images/preview/enok-tail.jpg" width="400" alt="Enok 6.2 with weapon station, tail view"></a></td>
+<td width="33%"><a href="../images/enok-top.jpg"><img src="../images/preview/enok-top.jpg" width="400" alt="Enok 6.2 with weapon station, top view"></a></td>
+</tr>
+</table>
 
 ### Without weapon station
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Enok 6.2 without weapon station, front view](../images/preview/enok-unarmed-front.jpg)](../images/enok-unarmed-front.jpg) | [![Enok 6.2 without weapon station, rear view](../images/preview/enok-unarmed-rear.jpg)](../images/enok-unarmed-rear.jpg) | [![Enok 6.2 without weapon station, side view](../images/preview/enok-unarmed-side.jpg)](../images/enok-unarmed-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Enok 6.2 without weapon station, head-on view](../images/preview/enok-unarmed-head-on.jpg)](../images/enok-unarmed-head-on.jpg) | [![Enok 6.2 without weapon station, tail view](../images/preview/enok-unarmed-tail.jpg)](../images/enok-unarmed-tail.jpg) | [![Enok 6.2 without weapon station, top view](../images/preview/enok-unarmed-top.jpg)](../images/enok-unarmed-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="../images/enok-unarmed-front.jpg"><img src="../images/preview/enok-unarmed-front.jpg" width="400" alt="Enok 6.2 without weapon station, front view"></a></td>
+<td width="33%"><a href="../images/enok-unarmed-rear.jpg"><img src="../images/preview/enok-unarmed-rear.jpg" width="400" alt="Enok 6.2 without weapon station, rear view"></a></td>
+<td width="33%"><a href="../images/enok-unarmed-side.jpg"><img src="../images/preview/enok-unarmed-side.jpg" width="400" alt="Enok 6.2 without weapon station, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="../images/enok-unarmed-head-on.jpg"><img src="../images/preview/enok-unarmed-head-on.jpg" width="400" alt="Enok 6.2 without weapon station, head-on view"></a></td>
+<td width="33%"><a href="../images/enok-unarmed-tail.jpg"><img src="../images/preview/enok-unarmed-tail.jpg" width="400" alt="Enok 6.2 without weapon station, tail view"></a></td>
+<td width="33%"><a href="../images/enok-unarmed-top.jpg"><img src="../images/preview/enok-unarmed-top.jpg" width="400" alt="Enok 6.2 without weapon station, top view"></a></td>
+</tr>
+</table>
 
 ## The real vehicle
 

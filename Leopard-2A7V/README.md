@@ -8,13 +8,20 @@ Main battle tank of the Bundeswehr (German Armed Forces) as a drivable mod for F
 
 Click a picture to open it in 4K.
 
-| Front | Rear | Side |
-|---|---|---|
-| [![Leopard 2 A7V, front view](../images/preview/leopard-front.jpg)](../images/leopard-front.jpg) | [![Leopard 2 A7V, rear view](../images/preview/leopard-rear.jpg)](../images/leopard-rear.jpg) | [![Leopard 2 A7V, side view](../images/preview/leopard-side.jpg)](../images/leopard-side.jpg) |
-
-| Head-on | Tail | Top |
-|---|---|---|
-| [![Leopard 2 A7V, head-on view](../images/preview/leopard-head-on.jpg)](../images/leopard-head-on.jpg) | [![Leopard 2 A7V, tail view](../images/preview/leopard-tail.jpg)](../images/leopard-tail.jpg) | [![Leopard 2 A7V, top view](../images/preview/leopard-top.jpg)](../images/leopard-top.jpg) |
+<table>
+<tr><th width="33%">Front</th><th width="33%">Rear</th><th width="33%">Side</th></tr>
+<tr>
+<td width="33%"><a href="../images/leopard-front.jpg"><img src="../images/preview/leopard-front.jpg" width="400" alt="Leopard 2 A7V, front view"></a></td>
+<td width="33%"><a href="../images/leopard-rear.jpg"><img src="../images/preview/leopard-rear.jpg" width="400" alt="Leopard 2 A7V, rear view"></a></td>
+<td width="33%"><a href="../images/leopard-side.jpg"><img src="../images/preview/leopard-side.jpg" width="400" alt="Leopard 2 A7V, side view"></a></td>
+</tr>
+<tr><th width="33%">Head-on</th><th width="33%">Tail</th><th width="33%">Top</th></tr>
+<tr>
+<td width="33%"><a href="../images/leopard-head-on.jpg"><img src="../images/preview/leopard-head-on.jpg" width="400" alt="Leopard 2 A7V, head-on view"></a></td>
+<td width="33%"><a href="../images/leopard-tail.jpg"><img src="../images/preview/leopard-tail.jpg" width="400" alt="Leopard 2 A7V, tail view"></a></td>
+<td width="33%"><a href="../images/leopard-top.jpg"><img src="../images/preview/leopard-top.jpg" width="400" alt="Leopard 2 A7V, top view"></a></td>
+</tr>
+</table>
 
 ## The real vehicle
 
