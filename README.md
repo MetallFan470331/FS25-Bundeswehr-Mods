@@ -182,4 +182,4 @@ Copyright (c) 2026 MetallFan470331. Licensed under [CC BY-NC 4.0](LICENSE): free
 
 ## Credits
 
-Made by MetallFan470331 and Claude.
+Made by MetallFan470331 and Claude Opus 5.6 (medium) by Anthropic.

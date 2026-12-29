@@ -10,7 +10,7 @@ Ideas, bug reports, performance tips and pull requests are welcome.
 
 ## Who works on this
 
-MetallFan470331 and Claude.
+MetallFan470331 and Claude Opus 5.6 (medium) by Anthropic.
 
 ## Bug reports
 
